@@ -1,0 +1,123 @@
+# Russian translations for  08_I18n package.
+# Copyright (C) 2026 THE  08_I18n'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the  08_I18n package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version:  08_I18n\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 21:14+0300\n"
+"PO-Revision-Date: 2026-11-09 21:47+0300\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: argp-help.c:229
+#, c-format
+msgid "%.*s: ARGP_HELP_FMT parameter requires a value"
+msgstr "%.*s: параметр ARGP_HELP_FMT требует значения"
+
+#: argp-help.c:239
+#, c-format
+msgid "%.*s: Unknown ARGP_HELP_FMT parameter"
+msgstr "%.*s: неизвестный параметр ARGP_HELP_FMT"
+
+#: argp-help.c:252
+#, c-format
+msgid "Garbage in ARGP_HELP_FMT: %s"
+msgstr "Некорректное значение в ARGP_HELP_FMT: %s"
+
+#: argp-help.c:1350
+msgid ""
+"Mandatory or optional arguments to long options are also mandatory or "
+"optional for any corresponding short options."
+msgstr ""
+"Обязательные или необязательные аргументы для длинных ключей также "
+"являются обязательными или необязательными для соответствующих коротких "
+"ключей."
+
+#: argp-help.c:1713
+msgid "Usage:"
+msgstr "Использование:"
+
+#: argp-help.c:1717
+msgid "  or: "
+msgstr "  или: "
+
+#: argp-help.c:1729
+msgid " [OPTION...]"
+msgstr " [ПАРАМЕТР...]"
+
+#: argp-help.c:1756
+#, c-format
+msgid "Try `%s --help' or `%s --usage' for more information.\n"
+msgstr "Попробуйте «%s --help» или «%s --usage» для получения более подробного описания.\n"
+
+#: argp-help.c:1784
+#, c-format
+msgid "Report bugs to %s.\n"
+msgstr "Сообщения об ошибках отправляйте по адресу %s.\n"
+
+#: argp-parse.c:168
+msgid "(PROGRAM ERROR) No version known!?"
+msgstr "(ОШИБКА ПРОГРАММЫ) Версия неизвестна!?"
+
+#: argp-parse.c:608
+#, c-format
+msgid "%s: Too many arguments\n"
+msgstr "%s: слишком много аргументов\n"
+
+msgid ""
+"Number guessing game. Pick a number from 1 to 100 and the program will "
+"try to guess it by asking yes/no questions."
+msgstr ""
+"Игра в угадывание числа. Загадайте число от 1 до 100, а программа "
+"попытается его угадать, задавая вопросы «да» или «нет»."
+
+msgid "Use Roman numerals (1-100)"
+msgstr "Используй римские цифры (1-100)"
+
+#, c-format
+msgid "Your number: %s\n"
+msgstr "Ваше число: %s\n"
+
+#, c-format
+msgid "Your number: %d\n"
+msgstr "Ваше число: %d\n"
+
+#, c-format
+msgid "Pick a number from 1 to 100\n"
+msgstr "Загадайте число от 1 до 100\n"
+
+#, c-format
+msgid "This number is greater than %s?\n"
+msgstr "Это число больше %s?\n"
+
+#, c-format
+msgid "This number is greater than %d?\n"
+msgstr "Это число больше %d?\n"
+
+#, c-format
+msgid "Error!\n"
+msgstr "Ошибка!\n"
+
+msgid "Yes\n"
+msgstr "Да\n"
+
+msgid "No\n"
+msgstr "Нет\n"
+
+msgid "Give this help list"
+msgstr "Показать этот список справки"
+
+msgid "Give a short usage message"
+msgstr "Показать краткое сообщение об использовании"
+
+msgid "Print program version"
+msgstr "Показать версию программы"

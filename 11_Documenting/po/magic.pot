@@ -1,0 +1,66 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the magic package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: magic 1.0\n"
+"Report-Msgid-Bugs-To: nrodicova@gmail.com\n"
+"POT-Creation-Date: 2026-12-21 09:47+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: prog.c:35
+msgid ""
+"Number guessing game. Pick a number from 1 to 100 and the program will try "
+"to guess it by asking yes/no questions."
+msgstr ""
+
+#: prog.c:47
+msgid "Use Roman numerals (1-100)"
+msgstr ""
+
+#: prog.c:153
+#, c-format
+msgid "Your number: %s\n"
+msgstr ""
+
+#: prog.c:155
+#, c-format
+msgid "Your number: %d\n"
+msgstr ""
+
+#: prog.c:173
+#, c-format
+msgid "Pick a number from 1 to 100\n"
+msgstr ""
+
+#: prog.c:181
+#, c-format
+msgid "This number is greater than %s?\n"
+msgstr ""
+
+#: prog.c:183
+#, c-format
+msgid "This number is greater than %d?\n"
+msgstr ""
+
+#: prog.c:186 prog.c:208
+#, c-format
+msgid "Error!\n"
+msgstr ""
+
+#: prog.c:193
+msgid "Yes\n"
+msgstr ""
+
+#: prog.c:200
+msgid "No\n"
+msgstr ""
